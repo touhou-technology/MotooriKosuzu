@@ -11,7 +11,7 @@ set(CMAKE_BUILD_TYPE Debug)
 # include CPM
 include(cmake/CPM.cmake)
 
-CPMAddPackage("gh:brainboxdotcc/DPP@10.1.6")
+CPMAddPackage("gh:brainboxdotcc/DPP@10.1.7")
 CPMAddPackage(
     NAME httplib
     GITHUB_REPOSITORY yhirose/cpp-httplib
