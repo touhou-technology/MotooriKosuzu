@@ -1,7 +1,6 @@
 #ifndef WRITINGBRUSH_H
 #define WRITINGBRUSH_H
 
-#include <coroutine>
 #include <dpp/dpp.h>
 
 class InitPen {
