@@ -30,8 +30,8 @@ add_executable(MotooriKosuzu
 
 target_link_libraries(MotooriKosuzu dpp curl)
 
-file(CREATE_LINK
-  ${CMAKE_SOURCE_DIR}/config/.mk.json
-  ${CMAKE_BINARY_DIR}/.mk.json
-  SYMBOLIC
-)
+#file(CREATE_LINK
+#  ${CMAKE_SOURCE_DIR}/config/.mk.json
+#  ${CMAKE_BINARY_DIR}/.mk.json
+#  SYMBOLIC
+#)
