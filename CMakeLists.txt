@@ -12,6 +12,11 @@ set(CMAKE_BUILD_TYPE Debug)
 include(cmake/CPM.cmake)
 
 CPMAddPackage("gh:brainboxdotcc/DPP@10.1.6")
+CPMAddPackage(
+    NAME httplib
+    GITHUB_REPOSITORY yhirose/cpp-httplib
+    GIT_TAG master
+)
 
 # MotooriKosuzu
 add_executable(MotooriKosuzu
@@ -28,7 +33,7 @@ add_executable(MotooriKosuzu
   src/WritingBrush.h
 )
 
-target_link_libraries(MotooriKosuzu dpp curl)
+target_link_libraries(MotooriKosuzu dpp curl httplib)
 
 #file(CREATE_LINK
 #  ${CMAKE_SOURCE_DIR}/config/.mk.json
