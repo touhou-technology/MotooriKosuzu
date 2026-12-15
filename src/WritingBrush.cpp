@@ -407,49 +407,49 @@ void UsePen::AutoComplete() {
 		}
 	});
 
-	// RobotSlips::bot->on_autocomplete([](const dpp::autocomplete_t &event) {
-	// 	if (event.name != "msh")
-	// 		return;
+	RobotSlips::bot->on_autocomplete([](const dpp::autocomplete_t &event) {
+		if (event.name != "msh")
+			return;
 
-	//     if(!MultiPen::setPen(event.command.channel_id))
-	//         return;
+	    if(!MultiPen::setPen(event.command.channel_id))
+	        return;
 
-	//     //Pure, maybe
-	// 	static auto TranslateMessageGet = [](const dpp::snowflake message_id =
-	// 0) {
+	    //Pure, maybe
+		static auto TranslateMessageGet = [](const dpp::snowflake message_id =
+	0) {
 
-	// 	RobotSlips::bot->messages_get(
-	// 		0,
-	// 		0, // around
-	// 		                          message_id,
-	// 		0, // after
-	// 		100, [](const dpp::confirmation_callback_t &event) {
-	// 			if (event.is_error()) {
-	// 				std::cerr << event.get_error().message << '\n';
-	// 				return;
-	// 			}
+		RobotSlips::bot->messages_get(
+			0,
+			0, // around
+			                          message_id,
+			0, // after
+			100, [](const dpp::confirmation_callback_t &event) {
+				if (event.is_error()) {
+					std::cerr << event.get_error().message << '\n';
+					return;
+				}
 
-	// 			auto messages = std::get<dpp::message_map>(event.value);
+				auto messages = std::get<dpp::message_map>(event.value);
 
-	// 			for (const auto &[id, message] : messages) {
-	// 				std::cout << message.content << '\n';
-	// 			}
-	// 		});
+				for (const auto &[id, message] : messages) {
+					std::cout << message.content << '\n';
+				}
+			});
 
-	// 		return;
-	// 	};
+			return;
+		};
 
-	// 	RobotSlips::bot->log(dpp::loglevel(dpp::ll_debug), event.name);
+		RobotSlips::bot->log(dpp::loglevel(dpp::ll_debug), event.name);
 
-	//     dpp::interaction_response AutoType(dpp::ir_autocomplete_reply);
-	//     std::cout << event.command.channel_id << std::endl;
+	    dpp::interaction_response AutoType(dpp::ir_autocomplete_reply);
+	    std::cout << event.command.channel_id << std::endl;
 
-	// 	for (auto& opt : event.options) {
-	//         std::string uservalue = std::get<std::string>(opt.value);
+		for (auto& opt : event.options) {
+	        std::string uservalue = std::get<std::string>(opt.value);
 
-	//         std::cout << uservalue << std::endl;
-	//     }
-	// });
+	        std::cout << uservalue << std::endl;
+	    }
+	});
 }
 
 // 这里是处理发送消息转义的
