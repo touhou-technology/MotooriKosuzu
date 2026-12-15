@@ -18,9 +18,10 @@ void InitPen::Init() {
 	HashPen::Init();
 
 	WebPen::Init();
-	//先要写什么再写什么
-	RobotPen::Init();
+}
 
+void InitPen::Start() {
+	RobotPen::Init();
 	UsePen::Init();
 }
 

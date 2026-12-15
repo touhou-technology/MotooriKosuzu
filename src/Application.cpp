@@ -3,7 +3,7 @@
 
 int main(int argc, char** argv) {
 	Kosuzu MotooriKosuzu;
-	MotooriKosuzu.StartDebug().WriteStone().Start();
+	MotooriKosuzu.StartDebug().StartBrush().Start();
 
 	return 9;
 }

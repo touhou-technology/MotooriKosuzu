@@ -35,6 +35,23 @@ add_executable(MotooriKosuzu
 
 target_link_libraries(MotooriKosuzu dpp curl httplib)
 
+# MotooriKosuzu-webhook
+add_executable(MotooriKosuzu-webhook
+  src/Application.cpp
+  src/BambooSlips.h
+  #src/Bookshelf.hpp
+  #src/Dictation.cpp
+  #src/Dictation.h
+  src/MotooriKosuzu.cpp
+  src/MotooriKosuzu.h
+  src/Stone.cpp
+  src/Stone.h
+  src/WritingBrush.cpp
+  src/WritingBrush.h
+)
+
+target_link_libraries(MotooriKosuzu-webhook dpp curl httplib)
+
 #file(CREATE_LINK
 #  ${CMAKE_SOURCE_DIR}/config/.mk.json
 #  ${CMAKE_BINARY_DIR}/.mk.json

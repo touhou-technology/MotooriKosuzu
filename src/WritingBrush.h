@@ -6,6 +6,7 @@
 class InitPen {
   public:
 	static void Init();
+    static void Start();
 };
 
 class ConfigPen {

@@ -11,6 +11,12 @@ Kosuzu &Kosuzu::StartDebug() {
 	return *this;
 }
 
+Kosuzu &Kosuzu::StartBrush() {
+    InitPen::Start();
+
+    return *this;
+}
+
 Kosuzu &Kosuzu::WriteStone() {
 	StoneTranslationObj::m_instance.reset(new StoneTranslationObj);
 

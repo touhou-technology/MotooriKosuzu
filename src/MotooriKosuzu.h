@@ -8,6 +8,8 @@ class Kosuzu {
   public:
 	Kosuzu &Start();
 
+	Kosuzu &StartBrush();
+
 	Kosuzu &WriteStone();
 
 	Kosuzu &StartDebug();
