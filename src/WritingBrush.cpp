@@ -191,12 +191,12 @@ void UsePen::OnReady() {
 			RobotSlips::bot->global_command_create(dpp::slashcommand("翻訳の停止", "翻訳を停止する", RobotSlips::bot->me.id));
 			RobotSlips::bot->global_command_create(dpp::slashcommand("双方向翻訳の停止", "双方向翻訳の停止", RobotSlips::bot->me.id));
 
-			// RobotSlips::bot->global_command_create(
-			// 	dpp::slashcommand("msh", "shell", RobotSlips::bot->me.id)
-			// 		.add_option(dpp::command_option(dpp::co_string,
-			// 										"auto_complete", "shell",
-			// 										true)
-			// 						.set_auto_complete(true)));
+			RobotSlips::bot->global_command_create(
+				dpp::slashcommand("msh", "shell", RobotSlips::bot->me.id)
+					.add_option(dpp::command_option(dpp::co_string,
+													"auto_complete", "shell",
+													true)
+									.set_auto_complete(true)));
 			//);//End
 		}//If End;
 		});//END
